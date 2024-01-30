@@ -7,6 +7,8 @@
 # TAGS ( post about specific topics such as #sports, #anime, #gossipdownthestreet, ect...)
 ### If the user is logged in, user can CREATE, READ, UPDATE, and DELETE
 
+#FOLLOW
+### If the user is logged in, user will be able to "follow" / "unfollow" other users and will be able to view their followers and who they follow. Logged in users will be able to view all the post made by users they follow in the "For you" page.
 
 # BONUS FEATURES
 ## SEARCH BAR
