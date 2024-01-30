@@ -32,22 +32,30 @@ While on any page of the site:
 I can log out of my account and be redirected to a page displaying recent post.
 So that I can easily log out to keep my information secure.
 
-# POSTS
-## CREATE
-Logged in users are able to make a post by clicking the "Create A Post" button. This can be about anything and does not have to be specific topic.
-## READ
-Logged in or logged out users can view any post made by users. Most recent post will be displayed at the top while older post are at the bottom of the page (DECENDING ORDER).
-## UPDATE
-Logged in users that own the post will see a edit/update button on their post and will be able to change post. On click, the edit/update button will retain the information that was already posted. This is so I will be able to fix any errors or change my mind about the content I have posted.
-## DELETE
-Logged in users that own the post will see a delete button that will delete their post permanently. A confirmation modal will pop up to confirm the deletion. This is so when I realize it was something I should not have posted or do not feel like posting it on my blog anymore, I can easily remove it from my page like it never happened.
+# Post
 
-# COMMENTS
-## CREATE
-Logged in users are able to make a comment by clicking the comment button that will have an comment icon. 
-## READ
-Logged in or logged out users can view any comments made by any users. Most recent comments will be displayed at the top while the older comments are at the bottom (DECENDING ORDER).
-## UPDATE
-Logged in users that own the post will see a edit/update button on their comment and will be able to change the comment. On click, the edit/update button will retain the information that was already posted. This is so I can fix any errors or change my comment to say something else that I want.
-## DELETE
-Logged in users that own the comment will see a delete button that will delete their comment permanently. A confirmation modal will pop up to confirm the deletion. This is so when I realize it was something I should not have commented on by mistake or do not want to interact with that post anymore, I can easily remove it.
+## Create post
+As a longed in user, I want to be able to post a new post. When I am on the /new-post page: I can write and submit a new post. So that I can share my thoughts and memes with any user that follows me.
+
+## Viewing Post
+As a logged in or logged out user, I want to be able to view a selected of most recent post. When I am on the /home I can view a selected amount of recent posts. So that I can read and interact with the thoughts and memes of whoever made that post. As a logged in or logged out user, I want to be able to view a specific post in detail. When i am on the /post/:id page: I can view the content of the post as well as the associated comments made on that post. So i can read and interact with the thoughts and memes with those who posted on the post. and add my own comments to interact with the comments already made and give my thoughts out to the world.
+
+## Updating post
+As a logged in user, i want to be able to edit my post by clicking on the update button associated with t he post anywhere the post appears. When I am on the /posts, /posts/:id, or /users/:id/posts pages: I can click "Update" to make changes to the post I have posted. SO i can fix any errors that I make in my post or change my mind about the content written.
+
+## Deleting post
+As a logged in user, I want to be able to delete my post by clicking the delete button associated with the post anywhere that post appears. When i am on the /posts, /posts/:id, or /users/:id/posts pages: I can click "Delete" to permanently delete a post that I have posted. So that when I realize I should not have publicly posted something I should not have, I can remove it from my page like it never happened. Once clicked, it opens a modal that confirms the deletion of the page. I can only see the delete button if it was a post i made.
+
+# Comments
+
+## Create Comments
+As a logged in suer, I want to be able to post new comments. When I am on the /posts page: I should be be able to click the comment icon. I can write and submit a new comment on a post. SO i can share my opinions with those who interacted with that specific post.
+
+## Viewing Comments
+As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a post. When i am on the /posts page: I can view a selected number of comments. So that I can read the comments that any user created an interact with the comment if it is my comment.
+
+## Updating Comments
+As a logged in user, I want to be able to update my comments buy clicking on the edit button associated with that post. When I am on the /posts/:id, or /users/:id/posts pages: I can click edit to make changes to comments I have posted. So that I can fix any errors or change my comment because I want to say something else. I can only edit a comment if it was a comment I made.
+
+## Deleting Comments
+As a logged in user, I want to be able to delete my comments by clicking the delete button associated with the post. When I am on the /posts/:id or /users/:id/posts pages: I can click "Delete" to permanently delete a comment I have posted. So that When i realize it was something I should not have commented on, I can remove it easily. I can only delete a comment if it was a comment I have made and will see a delete modal upon clicking to confirm deletion.
